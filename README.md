@@ -1,7 +1,3 @@
-# Steam help article tracker
+# Steam Help tracker
 
-Automatically tracking articles from the [Steam Help website](https://help.steampowered.com/).
-
-## Join our Discord
-
-[![Join our Discord](https://discord.com/api/guilds/467730051622764565/embed.png?style=banner2)](https://steamdb.info/discord/)
+Articles from the [Steam Help website](https://help.steampowered.com/), crawled daily and committed as they change.
