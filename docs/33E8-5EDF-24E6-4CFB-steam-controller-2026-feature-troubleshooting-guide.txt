@@ -137,7 +137,8 @@ The Steam Controller should be paired to the Puck it is packaged with by default
 
 To manually pair your Steam Controller to a Puck, simply plug the Puck into your PC via USB-C, making sure Steam is open and no games are running, and then place the Steam Controller on the Puck. You should see a Steam prompt to complete the pairing.
 
-[section id=sigstrength][/modes]
+[section id=sigstrength]
+[/section]
 
 [h4]Puck connectivity issues[/h4]
 

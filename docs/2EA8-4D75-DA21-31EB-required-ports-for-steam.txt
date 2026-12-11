@@ -27,6 +27,7 @@ The following are ports you need to have open on your router or firewall for Ste
 [*]UDP remote port 27000-27250: Game traffic [/*]
 [*]UDP local port 27031-27036: Remote Play [/*]
 [*]TCP local port 27036: Remote Play [/*]
+[*]UDP local port 10400-10405: SteamVR [/*]
 [*]UDP remote port 4380 [/*]
 
 [/list]
@@ -63,6 +64,12 @@ The following are ports you need to have open on your router or firewall for Ste
 
 [h3]Note:[/h3]
 Many university and business networks and proxies block required ports for Steam operation - please consult your network administrator to ensure the required ports are open if you are using a university/business network or a proxy. [b]Ports required for Steam can not be re-mapped to HTTP or reconfigured to a custom port range.[/b]
+[/section]
+
+[section style=important]
+
+[h3]Note:[/h3]
+Windows and some firewall / internet security software will require your network to be configured as a private network to allow Steam Remote Play traffic through on a local network.
 [/section]
 
 [section id=kb_advanced]
