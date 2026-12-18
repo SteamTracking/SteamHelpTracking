@@ -1,0 +1,15 @@
+[h1]Steam Bundles[/h1]
+
+Steam Bundles allow multiple products such as games, DLC, and/or soundtracks to be bundled together and offered at a discount for buying the set of things together.
+
+[img]https://shared.fastly.steamstatic.com/community_assets/images/steamworks_docs/english/BundlePurchaseOption2.jpg[/img]
+
+[h3]There are two types of Bundles to handle common scenarios:[/h3]
+
+[olist]
+
+[*][b]Complete The Set [/b]- Customers that purchase this type of Bundle will pay for, and receive, just the items in that bundle that they don't already have in their Steam library. This is most commonly used for bundles such as "Collector Pack" or "Franchise Pack" or "Developer Pack" that include two or more products (including games, software, or DLC). The customer can purchase one of these bundles as long as there is one or more item in the bundle they do not already have in their account. Customers can buy a complete the set bundle for themselves, or purchase one as a gift for a friend. In the gift situation, the complete the set rules still apply: the transaction will only charge for the items the recipient does not yet own.
+
+[*][b]Must Purchase Together[/b] - This is useful for bundles such as "Soundtrack Edition" or "Deluxe Edition" that include just a base game and single piece of DLC or related application (such as a Soundtrack). The customer can purchase this bundle only if they do not already have any of the products in the bundle. These types of Steam Bundles may also be purchased as gifts.
+
+[/olist]
